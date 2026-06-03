@@ -14,7 +14,7 @@ export default function Home() {
             href='/docentes'
             className='rounded-2xl border border-slate-200 p-6 transition hover:border-slate-300'
           >
-            <h2 className='text-xl font-semibold'>Docentes</h2>
+            <h2 className='text-xl font-semibold'>Docentes uraccan</h2>
             <p className='mt-1 text-sm text-slate-500'>Gestion de docentes.</p>
           </Link>
 
